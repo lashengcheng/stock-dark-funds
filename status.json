@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:12:11.883Z",
+  "generatedAt": "2026-12-05T15:21:45.928Z",
   "shanghaiDate": "2026-12-05",
   "fetchOutcome": "skipped",
   "publishedSnapshot": "2026-12-04",
@@ -11,28 +11,28 @@
       {
         "name": "腾讯行情 qt.gtimg.cn",
         "status": 200,
-        "ms": 794,
+        "ms": 1112,
         "reachable": true,
         "valid": true
       },
       {
         "name": "东财暗盘 quotederivates",
         "status": 200,
-        "ms": 745,
+        "ms": 1618,
         "reachable": true,
         "valid": false
       },
       {
         "name": "东财F10 emweb",
         "status": 200,
-        "ms": 1567,
+        "ms": 675,
         "reachable": true,
         "valid": true
       },
       {
         "name": "腾讯日K web.ifzq",
         "status": 200,
-        "ms": 1008,
+        "ms": 1603,
         "reachable": true,
         "valid": true
       }
