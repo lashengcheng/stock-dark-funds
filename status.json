@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-31T17:29:06.740Z",
+  "generatedAt": "2027-01-01T09:27:12.590Z",
   "shanghaiDate": "2027-01-01",
-  "fetchOutcome": "skipped",
+  "fetchOutcome": "success",
   "publishedSnapshot": "2026-12-31",
   "isUpToDate": false,
   "upstream": {
-    "allReachable": false,
+    "allReachable": true,
     "allValid": false,
     "results": [
       {
         "name": "腾讯行情 qt.gtimg.cn",
         "status": 200,
-        "ms": 909,
+        "ms": 1236,
         "reachable": true,
         "valid": true
       },
       {
         "name": "东财暗盘 quotederivates",
-        "status": null,
-        "ms": 452,
-        "reachable": false,
+        "status": 200,
+        "ms": 850,
+        "reachable": true,
         "valid": false
       },
       {
         "name": "东财F10 emweb",
         "status": 200,
-        "ms": 649,
+        "ms": 1202,
         "reachable": true,
         "valid": true
       },
       {
         "name": "腾讯日K web.ifzq",
         "status": 200,
-        "ms": 1175,
+        "ms": 962,
         "reachable": true,
         "valid": true
       }
@@ -51,5 +51,8 @@
       "avgVal": 61
     }
   },
-  "fetchLogTail": []
+  "fetchLogTail": [
+    "[17:27:11] 最新暗盘交易日: 2026-12-31",
+    "[17:27:11] ⏭ 2026-12-31 已有归档 out/history/2026-12-31.json，跳过（重建请先删除该文件）"
+  ]
 }
